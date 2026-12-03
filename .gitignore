@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Production
+target/
+**/target/
+build/
+**/build/
+
+# Environment files
+.env
+**/.env
+
+# Misc
+.DS_Store
